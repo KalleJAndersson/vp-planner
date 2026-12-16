@@ -11,6 +11,9 @@ Peasant-s-Bargain, only the `vp` repository, Contents read and write), so only
 people with write access to `vp` can read or change it. You can point the page at another repo/file under
 "Advanced: which file to use" on the sign-in screen.
 
+> **Do not delete, rename or move `Peasant-s-Bargain/vp`.** It is where every rating,
+> ranking and comment is saved. Without it the planner can only run in read-only guest mode.
+
 `data/seed.json` holds the public game list, used for read-only guest mode and as
 the starting list if the data file does not exist yet. Keep it in sync with
 `vp/data/planner.json` (without ratings and comments) when adding a game.
