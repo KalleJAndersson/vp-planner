@@ -1,0 +1,25 @@
+# Game Planner
+
+Live at https://kallejandersson.github.io/vp-planner/
+
+Rank, prioritise, rate, categorise and comment on Kalle's games together.
+
+This public repository holds only the page. The shared data (`data/planner.json`,
+with ratings and comments) stays in the private repo `KalleJAndersson/vp`, and
+everyone saves with their own GitHub token, so only collaborators on `vp` can read
+or change it. You can point the page at another repo/file under
+"Advanced: which file to use" on the sign-in screen.
+
+`data/seed.json` holds the public game list, used for read-only guest mode and as
+the starting list if the data file does not exist yet. Keep it in sync with
+`vp/data/planner.json` (without ratings and comments) when adding a game.
+
+Game pictures come from https://kallejandersson.github.io/planner/thumbs/, which
+the thumbnail workflow in `KalleJAndersson.github.io` keeps up to date.
+
+## Hosting
+
+GitHub Pages serves the `main` branch root (Settings, Pages). There is no build
+step: push to `main` and the page updates within a minute or two.
+
+Tests: `node tests/store.test.js`
