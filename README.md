@@ -1,13 +1,14 @@
 # Game Planner
 
-Live at https://kallejandersson.github.io/vp-planner/
+Live at https://peasant-s-bargain.github.io/vp-planner/
 
 Rank, prioritise, rate, categorise and comment on Kalle's games together.
 
 This public repository holds only the page. The shared data (`data/planner.json`,
-with ratings and comments) stays in the private repo `KalleJAndersson/vp`, and
-everyone saves with their own GitHub token, so only collaborators on `vp` can read
-or change it. You can point the page at another repo/file under
+with ratings and comments) stays in the private repo `Peasant-s-Bargain/vp`, and
+everyone saves with their own fine-grained GitHub token (resource owner
+Peasant-s-Bargain, only the `vp` repository, Contents read and write), so only
+people with write access to `vp` can read or change it. You can point the page at another repo/file under
 "Advanced: which file to use" on the sign-in screen.
 
 `data/seed.json` holds the public game list, used for read-only guest mode and as
