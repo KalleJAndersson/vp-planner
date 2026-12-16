@@ -18,6 +18,11 @@ people with write access to `vp` can read or change it. You can point the page a
 the starting list if the data file does not exist yet. Keep it in sync with
 `vp/data/planner.json` (without ratings and comments) when adding a game.
 
+Every game has a `mobile` tag: `"yes"` (plays well on a phone) or `"no"`
+(desktop only: a small fixed canvas on a phone, or keyboard controls). The tests
+require it, so set it when adding a game by hand. In the page it shows as
+📱 Mobile friendly / 🖥️ Desktop only, and the toolbar can filter on it.
+
 Game pictures come from https://kallejandersson.github.io/planner/thumbs/, which
 the thumbnail workflow in `KalleJAndersson.github.io` keeps up to date.
 
