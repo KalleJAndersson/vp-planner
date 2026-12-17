@@ -36,3 +36,13 @@ Tests: `node tests/store.test.js`
 ## Trends page (members only)
 
 `trends.html` shows market trends (Steam and mobile, 2021–2026), player personas, which games fit which persona, and a gamification toolbox. Its content is `data/analytics.json` in the private `Peasant-s-Bargain/vp` repository, fetched with the signed-in member's token, so guests only see a sign-in prompt. Edit that file to update the page; `node tests/analytics.test.js` (in vp) checks that every game id in it exists. New games appear in the persona table automatically through their categories; add them to a persona's `picks` for a strong fit.
+
+## Comment status
+
+Every comment is 🟠 **not implemented** (the default for a new comment), ✅ **implemented**
+or 💬 **just a note**. Anyone can change it with the coloured pill on the comment. When a
+comment gets implemented, set it to ✅ and add a 💬 note comment that says what changed
+(stored with `replyTo` pointing at the comment, so it shows right under it). Cards in the
+overview get an orange frame and "🟠 N comments not implemented" while any are open, and the
+toolbar can show only those games or sort by them. Old comments without a `status` count as
+not implemented.
