@@ -32,3 +32,7 @@ GitHub Pages serves the `main` branch root (Settings, Pages). There is no build
 step: push to `main` and the page updates within a minute or two.
 
 Tests: `node tests/store.test.js`
+
+## Trends page (members only)
+
+`trends.html` shows market trends (Steam and mobile, 2021–2026), player personas, which games fit which persona, and a gamification toolbox. Its content is `data/analytics.json` in the private `Peasant-s-Bargain/vp` repository, fetched with the signed-in member's token, so guests only see a sign-in prompt. Edit that file to update the page; `node tests/analytics.test.js` (in vp) checks that every game id in it exists. New games appear in the persona table automatically through their categories; add them to a persona's `picks` for a strong fit.
