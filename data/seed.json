@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "guestApi": "https://planner-mailbox.burpeesforall.workers.dev",
   "categories": [
     "Idle / incremental",
     "Puzzle",
