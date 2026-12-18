@@ -14,9 +14,12 @@ people with write access to `vp` can read or change it. You can point the page a
 > **Do not delete, rename or move `Peasant-s-Bargain/vp`.** It is where every rating,
 > ranking and comment is saved. Without it the planner can only run in read-only guest mode.
 
-`data/seed.json` holds the public game list, used for read-only guest mode and as
-the starting list if the data file does not exist yet. Keep it in sync with
-`vp/data/planner.json` (without ratings and comments) when adding a game.
+`data/seed.json` holds the public game list, used for read-only guest mode (by this
+page and by the copy at kallejandersson.github.io/planner/) and as the starting list if
+the data file does not exist yet. **It is generated: do not edit it here.** The "Sync
+public planner" workflow in `Peasant-s-Bargain/vp` rebuilds it from `vp/data/planner.json`
+(without ratings, comments and priorities) and copies the page files here after every
+push to vp's main. Add games and change the app in vp only.
 
 Every game has a `mobile` tag: `"yes"` (plays well on a phone) or `"no"`
 (desktop only: a small fixed canvas on a phone, or keyboard controls). The tests
