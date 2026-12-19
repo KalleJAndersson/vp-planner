@@ -86,7 +86,6 @@
     "gravity-swap",
     "who-flops-first",
     "yeet-the-teeth",
-    "nod-off",
     "sneeze-rocket"
   ],
   "games": [
@@ -1156,7 +1155,7 @@
       "title": "Who Flops First",
       "url": "https://kallejandersson.github.io/whoflops/",
       "releaseDate": "2026-12-19",
-      "description": "Goofy one-thumb prediction game (Stupid prototype). Four people race up four lanes toward a banana, a hole in the ice, a bar of soap... Tap the one you think wipes out first, then watch the slapstick. It's readable, not luck: ▲ marks show speed, 🍯 glue halves it, ❄️ ice doubles it, ⏰ late starters wait. 30 levels (glue from 6, ice from 11, late starts from 16, 'who flops LAST?' on even levels from 21), star for a first-try call.",
+      "description": "Goofy one-thumb prediction game (Stupid prototype). Four people race up four lanes toward a banana, a hole in the ice, a bar of soap... Tap who you think wipes out first, then watch the slapstick. Readable, not luck: ▲ marks show speed, 🍯 glue halves it, ❄️ ice doubles it, 🪑 benches make them nap, ⏰ late starters wait. During the race you get 2 💨 shoves to push a runner forward and rescue a wrong pick (each shove costs a star). 30 levels, 'who flops LAST?' every third level from 15, friend + world leaderboard (stars).",
       "status": "Prototype",
       "priority": "",
       "mobile": "yes",
@@ -1188,29 +1187,11 @@
       "addedAt": "2026-12-19T13:00:00Z"
     },
     {
-      "id": "nod-off",
-      "title": "Nod Off",
-      "url": "https://kallejandersson.github.io/nodoff/",
-      "releaseDate": "2026-12-19",
-      "description": "Goofy one-thumb timing game (Stupid prototype, highscore). You're asleep on the bus and your head droops toward the stranger next to you. Tap to jerk awake: the later you leave it, the more points (very close counts double), but if your head lands, it's over. Tap too early and you twitch: 3 twitches and they move seats. Bumps in the road (with a warning) jolt your head closer, and every 6 nods there's a new stop and a stranger stranger (a bear, a cactus, a vampire...).",
-      "status": "Prototype",
-      "priority": "",
-      "mobile": "yes",
-      "categories": [
-        "Stupid",
-        "Skill / action"
-      ],
-      "ratings": {},
-      "comments": [],
-      "addedBy": "KalleJAndersson",
-      "addedAt": "2026-12-19T13:00:00Z"
-    },
-    {
       "id": "sneeze-rocket",
-      "title": "Sneeze Rocket",
+      "title": "Germ Rocket",
       "url": "https://kallejandersson.github.io/sneezerocket/",
       "releaseDate": "2026-12-19",
-      "description": "Goofy one-thumb distance game (Stupid prototype, highscore). Hold to build a sneeze: ah... ah... the longer you hold, the stronger it gets, but your head tips back so the angle climbs too. Hold too long and it goes off straight up. Let go to blast across the library, tap for 3 mid-air tissue boosts. Book carts bounce you on, librarians shush you (+25), cats slow you, globes roll you further. Score = metres + bonuses.",
+      "description": "Goofy one-thumb distance game (Stupid prototype, highscore). Hold to build a sneeze: ah... ah... the longer you hold, the stronger it gets but your head tips back so the angle climbs too. Hold too long and it goes off straight up. Let go to blast across a room where you really shouldn't sneeze: the Library, a Wedding, the Cinema, a Royal Dinner, an Exam (each with its own things to bounce off, open the next by reaching 80-110 m). Tap for mid-air tissue boosts, grab 🌶️ peppers for more, and spend coins on Extra tissue, Big lungs and Hot sauce. Friend + world leaderboard.",
       "status": "Prototype",
       "priority": "",
       "mobile": "yes",
