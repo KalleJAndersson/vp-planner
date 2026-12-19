@@ -252,4 +252,12 @@ test('guest posts: separate average, members can hide and show them', () => {
   assert.strictEqual(S.guestAverage(S.findGame(S.normalize(seed), id)), null);
 });
 
+test('most played: every game starts at 3, played pings add one, ties share a place', () => {
+  const plays = { games: { b: { total: [4, 9, 1] }, c: { total: [1, 0, 1] }, gone: { total: [50, 0, 0] }, d: { total: ['x'] } } };
+  const r = S.mostPlayed(plays, ['a', 'b', 'c', 'd', 'e']);
+  assert.deepStrictEqual(r.map(g => [g.place, g.id, g.plays]),
+    [[1, 'b', 7], [2, 'c', 4], [3, 'a', 3], [3, 'd', 3], [3, 'e', 3]]);
+  assert.strictEqual(S.mostPlayed(null, ['a'])[0].plays, S.PLAYS_START);
+});
+
 console.log(passed + ' tests passed');
