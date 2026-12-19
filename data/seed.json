@@ -8,7 +8,8 @@
     "Simulation",
     "Skill / action",
     "Cozy",
-    "Strategy"
+    "Strategy",
+    "Stupid"
   ],
   "statuses": [
     "Idea",
@@ -82,7 +83,11 @@
     "living-bridge",
     "meet-me-halfway",
     "one-plank-short",
-    "gravity-swap"
+    "gravity-swap",
+    "who-flops-first",
+    "yeet-the-teeth",
+    "nod-off",
+    "sneeze-rocket"
   ],
   "games": [
     {
@@ -1145,6 +1150,78 @@
       "comments": [],
       "addedBy": "KalleJAndersson",
       "addedAt": "2026-12-18T07:00:00Z"
+    },
+    {
+      "id": "who-flops-first",
+      "title": "Who Flops First",
+      "url": "https://kallejandersson.github.io/whoflops/",
+      "releaseDate": "2026-12-19",
+      "description": "Goofy one-thumb prediction game (Stupid prototype). Four people race up four lanes toward a banana, a hole in the ice, a bar of soap... Tap the one you think wipes out first, then watch the slapstick. It's readable, not luck: ▲ marks show speed, 🍯 glue halves it, ❄️ ice doubles it, ⏰ late starters wait. 30 levels (glue from 6, ice from 11, late starts from 16, 'who flops LAST?' on even levels from 21), star for a first-try call.",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Stupid",
+        "Puzzle"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedBy": "KalleJAndersson",
+      "addedAt": "2026-12-19T13:00:00Z"
+    },
+    {
+      "id": "yeet-the-teeth",
+      "title": "Yeet the Teeth",
+      "url": "https://kallejandersson.github.io/yeetteeth/",
+      "releaseDate": "2026-12-19",
+      "description": "Goofy one-thumb flinging game (Stupid prototype). Tap once to stop the swinging arrow (angle), tap again to stop the power meter, and YEET: grandpa's teeth into the glass, the cat into its basket, a fish to the penguin. 20 levels with walls, trampolines, fans and sliding targets; the last throw's path stays as a ghost so you can adjust. Stars by throws (1 = 3 stars).",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Stupid",
+        "Skill / action"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedBy": "KalleJAndersson",
+      "addedAt": "2026-12-19T13:00:00Z"
+    },
+    {
+      "id": "nod-off",
+      "title": "Nod Off",
+      "url": "https://kallejandersson.github.io/nodoff/",
+      "releaseDate": "2026-12-19",
+      "description": "Goofy one-thumb timing game (Stupid prototype, highscore). You're asleep on the bus and your head droops toward the stranger next to you. Tap to jerk awake: the later you leave it, the more points (very close counts double), but if your head lands, it's over. Tap too early and you twitch: 3 twitches and they move seats. Bumps in the road (with a warning) jolt your head closer, and every 6 nods there's a new stop and a stranger stranger (a bear, a cactus, a vampire...).",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Stupid",
+        "Skill / action"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedBy": "KalleJAndersson",
+      "addedAt": "2026-12-19T13:00:00Z"
+    },
+    {
+      "id": "sneeze-rocket",
+      "title": "Sneeze Rocket",
+      "url": "https://kallejandersson.github.io/sneezerocket/",
+      "releaseDate": "2026-12-19",
+      "description": "Goofy one-thumb distance game (Stupid prototype, highscore). Hold to build a sneeze: ah... ah... the longer you hold, the stronger it gets, but your head tips back so the angle climbs too. Hold too long and it goes off straight up. Let go to blast across the library, tap for 3 mid-air tissue boosts. Book carts bounce you on, librarians shush you (+25), cats slow you, globes roll you further. Score = metres + bonuses.",
+      "status": "Prototype",
+      "priority": "",
+      "mobile": "yes",
+      "categories": [
+        "Stupid",
+        "Skill / action"
+      ],
+      "ratings": {},
+      "comments": [],
+      "addedBy": "KalleJAndersson",
+      "addedAt": "2026-12-19T13:00:00Z"
     }
   ]
 }
